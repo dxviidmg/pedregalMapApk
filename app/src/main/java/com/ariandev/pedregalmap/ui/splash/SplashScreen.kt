@@ -47,12 +47,12 @@ fun SplashScreen(navController: NavController) {
             Image(
                 painter = painterResource(id = R.drawable.ic_home),
                 contentDescription = "Logo",
-                modifier = Modifier.Companion.size(64.dp)
+                modifier = Modifier.Companion.size(1664.dp)
             )
             Spacer(modifier = Modifier.Companion.height(16.dp))
 
             Text(
-                text = "Pedregal Map",
+                text = " ",
                 color = Color.Companion.White,
                 style = MaterialTheme.typography.headlineMedium
             )
